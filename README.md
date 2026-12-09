@@ -1,74 +1,50 @@
+ <div align="center">
 
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312E81,100:6D28D9&height=150&section=header&text=Sharan%20Devadiga&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20Development&descAlignY=62&descSize=17&animation=fadeIn"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312E81,100:6D28D9&height=220&section=header&text=Sharan%20Devadiga&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Development&descAlignY=60&descSize=20&animation=fadeIn"/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Reliable+Backend+Systems;Node.js+%7C+Express.js+%7C+REST+APIs;PostgreSQL+%7C+React.js;Learn.+Build.+Evolve.)](https://git.io/typing-svg)
 
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+Real-World+Applications;Node.js+%7C+Express.js+%7C+REST+APIs;React.js+%7C+PostgreSQL;Backend+Development+%7C+Full+Stack)](https://git.io/typing-svg)
-
-<br/>
-
-<a href="https://www.linkedin.com/in/sharan-devadiga-897549329/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:devadigasharan8@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://sharan-devadiga-portfolio.netlify.app/" target="_blank">
-<img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+<a href="https://www.linkedin.com/in/sharan-devadiga-897549329/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:devadigasharan8@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://sharan-devadiga-portfolio.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 
 </div>
-
-<br/>
 
 ---
 
 ## 👨‍💻 About Me
 
-Software Engineer focused on building and maintaining real-world web applications, backend systems and business solutions. I work across the development lifecycle, from implementing features and integrating APIs to database operations, debugging and deployment.
+Backend-focused Software Engineer passionate about building reliable, scalable web applications and backend systems. Experienced in API development, database management, third-party integrations and production deployment.
 
-- Building backend services and REST APIs using Node.js and Express.js.
-- Developing frontend applications using React.js and JavaScript.
-- Working with PostgreSQL, MongoDB and MySQL.
-- Implementing business logic, authentication, third-party integrations and reporting systems.
-- Handling database operations, production debugging and application maintenance.
-- Working with servers, deployment processes and live applications.
-- Collaborating on real-world projects and turning requirements into functional software.
+- Backend development with Node.js, Express.js and REST APIs.
+- Frontend development with React.js and JavaScript.
+- Database design and management using PostgreSQL, MongoDB and MySQL.
+- Authentication, API integrations, debugging and deployment.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Backend
+**Backend**
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,php&perline=10"/>
-</p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,java,php"/>
 
-### Frontend
+**Frontend**
 
-<p>
-<img src="https://skillicons.dev/icons?i=js,react,html,css,tailwind,bootstrap&perline=10"/>
-</p>
+<img src="https://skillicons.dev/icons?i=js,react,html,css,tailwind,bootstrap"/>
 
-### Databases
+**Databases**
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&perline=10"/>
-</p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql"/>
 
-### Tools & Deployment
+**Tools & Deployment**
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,linux,nginx,aws&perline=10"/>
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,linux,nginx,aws"/>
 
 ---
 
 <div align="center">
 
-*Keep Building. Keep Shipping.*
+*const mindset = "Built by challenges. Driven by growth.";*
 
 </div>
