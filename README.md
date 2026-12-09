@@ -69,12 +69,6 @@ Software Engineer focused on building and maintaining real-world web application
 
 <div align="center">
 
-## 🐍 GitHub Contributions
-
-<img src="https://raw.githubusercontent.com/sharan-devadiga/sharan-devadiga/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
-
-<br/>
-
 *Keep Building. Keep Shipping.*
 
 </div>
