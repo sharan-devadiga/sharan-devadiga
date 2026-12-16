@@ -26,7 +26,7 @@ Backend-focused Software Engineer passionate about building reliable, scalable w
 - Building backend services and REST APIs using Node.js and Express.js.
 - Developing frontend applications using React.js and JavaScript.
 - Designing and managing databases using PostgreSQL, MongoDB and MySQL.
-- Implementing authentication, API integrations, debugging and deployment
+- Implementing authentication, API integrations, debugging and deployment.
 
 ---
 
